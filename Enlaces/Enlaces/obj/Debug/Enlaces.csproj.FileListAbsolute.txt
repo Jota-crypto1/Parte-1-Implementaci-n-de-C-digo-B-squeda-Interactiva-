@@ -1,0 +1,7 @@
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\obj\Debug\Enlaces.csproj.AssemblyReference.cache
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\obj\Debug\Enlaces.csproj.CoreCompileInputs.cache
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\bin\Debug\Enlaces.exe.config
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\bin\Debug\Enlaces.exe
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\bin\Debug\Enlaces.pdb
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\obj\Debug\Enlaces.exe
+C:\Carpeta de trabajo C#\Enlaces\Enlaces\obj\Debug\Enlaces.pdb
